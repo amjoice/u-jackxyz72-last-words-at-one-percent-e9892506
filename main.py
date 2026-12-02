@@ -2,7 +2,7 @@
 
 A phone battery at 1% spends its last words on its owner: it lived
 at 1% for three hours out of spite, and the charger was in the
-owner's pocket the whole time. One line, 87 characters, written to
+owner's pocket the whole time. One line, 89 characters, written to
 /output/entry.txt. Stdlib only; deterministic.
 """
 
